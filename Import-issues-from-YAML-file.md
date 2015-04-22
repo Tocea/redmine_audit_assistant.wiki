@@ -2,6 +2,8 @@ This plugin allows you to import requirements from a YAML file and convert them 
 
 ## Import issues
 
+In a project's menu, you will find a tab called 'Import'. From there, you will be able to upload a YAML file that describes requirements. Once you click on the 'save' button, the requirements will be loaded and converted to issues.
+
 Example of YAML file that can be imported :
 
 ```
