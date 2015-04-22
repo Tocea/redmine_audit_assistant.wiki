@@ -35,3 +35,17 @@ requirements:
    charge: 9.5
    type: my_tracker
 ```
+
+## assign a user to an issue
+
+You can assign a user to an issue directly from the YAML file. By default, the issues created are assigned to the current Redmine user, but you can override this by setting the property **assignee** to a requirement with the login of another Redmine user.
+
+Example of YAML file with a user assigned to a requirement:
+```
+---
+requirements:
+ - name: Learn something
+   description: A very important awesome issue
+   assignee: jsnow
+   type: my_tracker
+```
