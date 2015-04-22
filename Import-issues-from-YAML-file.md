@@ -14,6 +14,7 @@ requirements:
    start_date: 01/04/2015
    effective_date: 20/04/2015
    priority: 1
+   category: A Project's Category
    children:
     - name: My Awesome Sub-Issue
       description:
