@@ -17,3 +17,19 @@ requirements:
       charge: 9.5
       type: my_tracker
 ```
+
+If you want to create the issues in a specific project's version. You can select the version from the IHM or you can also indicate a version in the YAML file. If the version doesn't exist, it will be automatically created.
+
+Example of YAML file with a version:
+```
+---
+version:
+ name: My Version
+ date: 20/04/2015
+
+requirements:
+ - name: My Awesome Issue
+   description: A very important awesome issue
+   charge: 9.5
+   type: my_tracker
+```
