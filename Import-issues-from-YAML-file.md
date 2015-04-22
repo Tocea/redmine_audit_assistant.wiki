@@ -51,3 +51,21 @@ requirements:
    assignee: jsnow
    type: my_tracker
 ```
+
+## create a checklist into an issue
+
+If you use the [Checklist Redmine Plugin](http://www.redminecrm.com/projects/checklist/pages/1), you can import a checklist directly from the YAML file.
+
+Example:
+```
+---
+requirements:
+ - name: My Awesome Issue
+   description: A very important awesome issue
+   type: my_tracker
+   checklist:
+    - item 1
+    - item 2
+    - item 3
+```
+
