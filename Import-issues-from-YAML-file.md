@@ -52,7 +52,7 @@ requirements:
    type: my_tracker
 ```
 
-## create a checklist into an issue
+## create a checklist in an issue
 
 If you use the [Checklist Redmine Plugin](http://www.redminecrm.com/projects/checklist/pages/1), you can import a checklist directly from the YAML file.
 
