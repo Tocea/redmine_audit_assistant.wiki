@@ -1,6 +1,6 @@
 This plugin allows you to import requirements from a YAML file and convert them to issues.
 
-## Import requirements
+## Import issues
 
 Example of YAML file that can be imported :
 
@@ -17,6 +17,8 @@ requirements:
       charge: 9.5
       type: my_tracker
 ```
+
+## import issues into a project's version
 
 If you want to create the issues in a specific project's version. You can select the version from the IHM or you can also indicate a version in the YAML file. If the version doesn't exist, it will be automatically created.
 
