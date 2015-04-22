@@ -11,6 +11,8 @@ requirements:
    description: A very important awesome issue
    charge: 9.5
    type: my_tracker
+   start_date: 01/04/2015
+   effective_date: 20/04/2015
    children:
     - name: My Awesome Sub-Issue
       description:
