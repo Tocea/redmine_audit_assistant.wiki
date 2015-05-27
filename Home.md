@@ -1,5 +1,7 @@
 ## Features
 
-1. [import issues from YAML file](Import-issues-from-YAML-file)
+1. [Import issues from YAML file](Import-issues-from-YAML-file)
 
 2. [Hooks](Hooks)
+
+3. [Generate a progress report](Generate-progress-report)
