@@ -5,3 +5,5 @@
 2. [Hooks](Hooks)
 
 3. [Generate a progress report](Generate-progress-report)
+
+4. [Issue status buttons](Issue-status-buttons)
