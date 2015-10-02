@@ -1,4 +1,10 @@
-In a project's menu, you will find a tab called 'Progress Report'. From there, you will be able to generate a progress report for the current project.
+## Activation
+
+To use this feature, the project module called "_Progress Report_" must be enabled in the Project Configuration Panel.
+
+## Usage
+
+In a project's menu, you will find a tab called "_Progress Report_". From there, you will be able to generate a progress report for the current project.
 
 To generate this report, you will need: 
 * a period
